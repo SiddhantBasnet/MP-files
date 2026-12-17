@@ -6,5 +6,5 @@ A minimal static site that downloads `MP-files.zip` when opened. The download li
 
 1. Import `SiddhantBasnet/MP-files` in Vercel.
 2. Select **Other** as the framework preset.
-3. Leave the build command empty and use `.` as the output directory.
+3. Leave the build command empty. Vercel will serve the `public` directory.
 4. Deploy.
